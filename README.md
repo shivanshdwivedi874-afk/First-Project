@@ -3,4 +3,8 @@ This is my first git Repository
 <br>
 Author -Shivansh kumar Dwivedi
 <br>
-This is a basic calculator project built using C / Java / HTML-CSS-JavaScript (choose what you use). It performs simple arithmetic operations like addition, subtraction, multiplication, and division.  The goal of this project is to understand the basics of programming, user input handling, and logical operations.
+# First Project
+
+Author - Shivansh Kumar Dwivedi
+
+This is a basic calculator project built using HTML, CSS, and Java. The project performs simple arithmetic operations such as addition, subtraction, multiplication, and division. HTML and CSS are used for the user interface, while Java is used for the calculator logic. The purpose of this project is to learn programming fundamentals, user input handling, and basic application development.
